@@ -424,7 +424,7 @@ jinja2==3.1.6
     #   distributed
     #   litellm
 jira==3.10.5
-jiter==0.12.0
+jiter==0.21.0
     # via openai
 jmespath==1.0.1
     # via
